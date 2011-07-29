@@ -14,7 +14,7 @@ ScoutApp...
 
 #### Dependency 0: Ruby and Rake
 
-_Skip this and move onto Dependency 1 if you already have Ruby and Rake installed._
+_Skip this and move onto Dependency 1 if you already have Ruby and Rake installed as this is only needed to start setting up the development environment._
 
 ##### RVM
 
