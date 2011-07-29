@@ -34,11 +34,19 @@ With ruby installed, install rake:
 
 #### Dependency 1: Adobe AIR Runtime: Install 2.7 or Greater
 
-Check your current version:
+From within the directory where you checked out the scout-app repository, you can check your current version:
 
     rake air:version:check
 
 If you need to update your SDK, you can follow the instructions given from the "air:version:check" or you will need to download/install manually.
+
+### Dependency 2: Setting Up Your Development Environment
+
+From within the directory where you checked out the scout-app repository, you can run the following:
+
+    rake setup_dev
+
+Everything should be automated for you except for the Adobe AIR developer tools. If you don't have those installed follow the instructions printed out by running "rake setup_dev".
 
 ### Step 3: Running ScoutApp
 
