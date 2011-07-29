@@ -32,27 +32,21 @@ With ruby installed, install rake:
 
     gem install rake
 
-#### Dependency 1: Adobe AIR Runtime: Install 2.7 or Greater
-
-From within the directory where you checked out the scout-app repository, you can check your current version:
-
-    rake air:version:check
-
-If you need to update your SDK, you can follow the instructions given from the "air:version:check" or you will need to download/install manually.
-
-### Dependency 2: Setting Up Your Development Environment
+### Dependency 1: Setting Up Your Development Environment
 
 From within the directory where you checked out the scout-app repository, you can run the following:
 
     rake setup_dev
 
-Everything should be automated for you except for the Adobe AIR developer tools. If you don't have those installed follow the instructions printed out by running "rake setup_dev".
+If something cannot be automatically installed this task will print out instructions or information for how to install the missing components.
+
+_Note: once setup_dev is installed everything to run ScoutApp in development will be handled through a vendorized installation of JRuby and Bundler. From here on out you will want to run "bin/rake" to ensure you are running with JRuby. 
 
 ### Step 3: Running ScoutApp
 
 You should be able to run ScoutApp now, via a rake task from the project root in a console:
 
     # run ScoutApp in development (runs with AIR debugger/console)
-    rake run:development
+    bin/rake run:development
 
-As a shortcut, you can simply run "rake" with no arguments and it will launch ScoutApp in development. Note, there are several rake tasks available to you. Run "rake -T" to see them all.
+As a shortcut, you can simply run "bin/rake" with no arguments and it will launch ScoutApp in development. Note, there are several rake tasks available to you. Run "bin/rake -T" to see them all.
