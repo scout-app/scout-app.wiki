@@ -40,7 +40,7 @@ If something cannot be automatically installed this task will print out instruct
 
 _Note: once setup_dev is installed everything to run ScoutApp in development will be handled through a vendorized installation of JRuby and Bundler. From here on out you will want to run "bin/rake" to ensure you are running with JRuby. 
 
-### Step 3: Running ScoutApp
+### Step 4: Running ScoutApp
 
 You should be able to run ScoutApp now, via a rake task from the project root in a console:
 
