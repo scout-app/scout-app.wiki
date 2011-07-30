@@ -36,7 +36,7 @@ With ruby installed, install rake:
 
 From within the directory where you checked out the scout-app repository, you can run the following:
 
-    rake setup_dev
+    rake dev:setup
 
 If something cannot be automatically installed this task will print out instructions or information for how to install the missing components.
 
@@ -47,6 +47,13 @@ _Note: once setup_dev is installed everything to run ScoutApp in development wil
 You should be able to run ScoutApp now, via a rake task from the project root in a console:
 
     # run ScoutApp in development (runs with AIR debugger/console)
-    bin/rake run:development
+    bin/rake
 
-As a shortcut, you can simply run "bin/rake" with no arguments and it will launch ScoutApp in development. Note, there are several rake tasks available to you. Run "bin/rake -T" to see them all.
+Running "bin/rake" is a shortcut to running "bin/rake run:development". There are several rake tasks available to you. Run "bin/rake -T" to see them all.
+
+
+### Misc Things That May Be Of Use
+
+* "bin/rake dev:clean" will clean your vendorized development environment. You can re-run "bin/rake dev:setup" to re-initialize it.
+* "bin/rake dev:redo" will clean and then setup your development environment. This can be useful when you want to start fresh.
+* JRuby and Rubygems are vendorized into site/vendor/
