@@ -10,9 +10,7 @@ ScoutApp...
 
     git clone git@github.com:mhs/scout-app.git
 
-### Step 2: Install Dependencies
-
-#### Dependency 0: Ruby and Rake
+### Step 2: Install Dependencies (Ruby, Rake)
 
 _Skip this and move onto Dependency 1 if you already have Ruby and Rake installed as this is only needed to start setting up the development environment._
 
@@ -32,7 +30,7 @@ With ruby installed, install rake:
 
     gem install rake
 
-### Dependency 1: Setting Up Your Development Environment
+### Step 3: Setting Up Your Development Environment
 
 From within the directory where you checked out the scout-app repository, you can run the following:
 
