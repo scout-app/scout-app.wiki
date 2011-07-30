@@ -12,23 +12,7 @@ ScoutApp...
 
 ### Step 2: Install Dependencies (Ruby, Rake)
 
-_Skip this and move onto if you already have Ruby and Rake installed as this is only needed to start setting up the development environment._
-
-##### RVM
-
-If you do not have RVM then install it, instructions can be found here: http://rvm.beginrescueend.com
-
-##### Ruby
-
-Now that RVM is installed, install the latest stable ruby. Currently we're using 1.9.2:
-
-    rvm install ruby-1.9.2
-
-##### Rake
-
-With ruby installed, install rake:
-
-    gem install rake
+The only dependencies are that you have Ruby and Rake installed first. You *only* need these to set up the ScoutApp development environment. If you do not have Ruby on Rake please see [[Installing-Ruby,-Rake-for-Developing-ScoutApp]] otherwise you can skip this step altogether.
 
 ### Step 3: Setting Up Your Development Environment
 
