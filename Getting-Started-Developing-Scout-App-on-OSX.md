@@ -12,7 +12,7 @@ ScoutApp...
 
 ### Step 2: Install Dependencies (Ruby, Rake)
 
-_Skip this and move onto Dependency 1 if you already have Ruby and Rake installed as this is only needed to start setting up the development environment._
+_Skip this and move onto if you already have Ruby and Rake installed as this is only needed to start setting up the development environment._
 
 ##### RVM
 
