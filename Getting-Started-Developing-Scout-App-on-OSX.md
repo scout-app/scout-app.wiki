@@ -28,7 +28,6 @@ _Note: once setup_dev is installed everything to run ScoutApp in development wil
 
 You should be able to run ScoutApp now, via a rake task from the project root in a console:
 
-    # run ScoutApp in development (runs with AIR debugger/console)
     bin/rake
 
 Running "bin/rake" is a shortcut to running "bin/rake run:development". There are several rake tasks available to you. Run "bin/rake -T" to see them all.
