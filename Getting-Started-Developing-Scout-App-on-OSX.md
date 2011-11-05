@@ -11,7 +11,9 @@ ScoutApp...
 
 ### Step 2: Install Dependencies (Ruby, Rake, Bundler)
 
-The only dependencies are that you have Ruby and Rake installed first. You *only* need these to set up the ScoutApp development environment. If you do not have Ruby on Rake please see [[Installing-Ruby,-Rake-for-Developing-ScoutApp]] otherwise you can skip this step altogether.
+The first two dependencies are that you have Ruby 1.9.x and Rake installed first. If you do not have Ruby on Rake please see [[Installing-Ruby,-Rake-for-Developing-ScoutApp]] otherwise you can skip this step altogether.
+
+Lastly, you need to have [coffee-script][0] installed. If you have [homebrew][1] installed then running "rake" will auto-install it for you. If you do not have [homebrew][1] installed you will need to install coffee-script yourself.
 
 ### Step 3: Setting Up Your Development Environment
 
@@ -32,3 +34,6 @@ You should be able to run ScoutApp now, via a rake task from the project root in
 
 * "rake dev:clean" will clean your vendorized development environment. You can re-run "bin/rake dev:setup" to re-initialize it.
 * "rake dev:redo" will clean and then setup your development environment. This can be useful when you want to start fresh.
+
+[0]: http://jashkenas.github.com/coffee-script/
+[1]: https://github.com/mxcl/homebrew
