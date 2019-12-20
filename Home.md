@@ -1,4 +1,4 @@
-All content in this wiki relates to the 2012 version of Scout-App. If you are looking for documentation about the 2017 version:
+## All content in this wiki relates to the 2012 version of Scout-App. If you are looking for documentation about the 2017+ version:
 
 * https://github.com/scout-app/scout-app/tree/master/documentation
 
